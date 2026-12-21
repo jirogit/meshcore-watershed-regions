@@ -46,8 +46,10 @@ lower-columbia, columbia-clatskan, willamette-basin, lower-willamette, johnson-w
 
 ## Maps
 
-- `maps/regions-official-rivers6-huc12-en.svg`: the whole area, with the Willamette, Columbia, Clackamas, Tualatin, Multnomah Channel and Johnson Creek
-- `maps/regions-portland-rivers6-huc12-en.svg`: only the units that overlap the City of Portland
+- [Whole area](maps/regions-official-rivers6-huc12-en.svg): with the Willamette, Columbia, Clackamas, Tualatin, Multnomah Channel and Johnson Creek
+- [City of Portland](maps/regions-portland-rivers6-huc12-en.svg): only the units that overlap the City of Portland
+
+![Regions that overlap the City of Portland](maps/regions-portland-rivers6-huc12-en.svg)
 
 Boundaries and river lines are simplified to keep the files small (about 50 KB), so small details near edges may be off.
 
