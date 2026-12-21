@@ -38,6 +38,8 @@ Names are 18 characters or fewer. The top three levels (salmon-nation, cascadia,
 | fanno-tualatin | Fanno Creek-Tualatin River | 1709001005 | HUC-10 |
 | clackamas | Clackamas | 17090011 | HUC-8 |
 
+**The trickiest pair:** slough-willamette (Columbia Slough-Willamette River, 1709001202, HUC-10) includes columbia-slough (Columbia Slough, 170900120201, HUC-12). The names look alike, but columbia-slough is a smaller unit inside slough-willamette, not a separate area next to it.
+
 Only the units listed here are in the tree. Other HUC-8 units inside 1708 and 1709 (for example the Lewis or Cowlitz) are not included yet.
 
 ### Units that overlap the City of Portland
