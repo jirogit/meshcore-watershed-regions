@@ -122,3 +122,7 @@ Some older documents (for example an EPA list from 2015) use earlier numbering i
 - River lines: geoconnex mainstems (reference.geoconnex.us)
 - City of Portland boundary: City of Portland (PortlandMaps, built from Metro RLIS), data updated 2026-11-11
 - MeshCore region commands: https://docs.meshcore.io/cli_commands and https://blog.meshcore.io/2026/01/20/region-filtering
+
+## License
+
+This proposal (text, tables and maps) is released under CC0 1.0 Universal. Use it freely, no credit needed.
