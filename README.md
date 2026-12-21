@@ -26,6 +26,7 @@ Names are 19 characters or fewer (tested on a repeater). The top three levels (s
 | lower-columbia | Lower Columbia | 1708 | HUC-4 |
 | columbia-sandy | Lower Columbia-Sandy | 17080001 | HUC-8 |
 | columbia-clatskanie | Lower Columbia-Clatskanie | 17080003 | HUC-8 |
+| salmon-columbia | Salmon Creek-Frontal Columbia River | 1708000301 | HUC-10 |
 | willamette-basin | Willamette | 1709 | HUC-4 |
 | upper-willamette | Upper Willamette | 17090003 | HUC-8 |
 | middle-willamette | Middle Willamette | 17090007 | HUC-8 |
@@ -44,7 +45,7 @@ Only the units listed here are in the tree. Other HUC-8 units inside 1708 and 17
 
 ### Units that overlap the City of Portland
 
-lower-columbia, columbia-clatskanie, willamette-basin, lower-willamette, johnson-willamette, slough-willamette, columbia-slough, multnomah-channel, tualatin, fanno-tualatin (plus the three informal levels above them). No unit lies completely inside the city. clackamas stays just outside the city limits (about 370 m).
+lower-columbia, columbia-clatskanie, salmon-columbia, willamette-basin, lower-willamette, johnson-willamette, slough-willamette, columbia-slough, multnomah-channel, tualatin, fanno-tualatin (plus the three informal levels above them). No unit lies completely inside the city. clackamas stays just outside the city limits (about 370 m).
 
 ## Maps
 
@@ -70,6 +71,7 @@ region load
         lower-columbia
           columbia-sandy
           columbia-clatskanie
+            salmon-columbia
         willamette-basin
           upper-willamette
           middle-willamette
@@ -103,6 +105,7 @@ region load
   lower-columbia
   columbia-sandy
   columbia-clatskanie
+  salmon-columbia
   willamette-basin
   upper-willamette
   middle-willamette
