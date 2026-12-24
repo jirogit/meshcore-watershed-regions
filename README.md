@@ -16,28 +16,28 @@ These watershed names don't compete with other naming styles. City names, airpor
 
 ## The region tree
 
-Names are 19 characters or fewer (tested on a repeater). The top three levels (salmon-nation, cascadia, columbia-basin) are informal and have no official boundary.
+Names are 19 characters or fewer (tested on a repeater). The top three levels (salmon-nation, cascadia, columbia-basin) are informal and have no official boundary. Click a HUC code to see that watershed drawn on a map (Geoconnex Reference Service, a public service that serves USGS watershed boundaries); the three informal levels have no map link.
 
 | Region name | Official name (USGS WBD) | HUC code | Level |
 |---|---|---|---|
 | salmon-nation | none (informal bioregion) | none | – |
 | cascadia | none (informal bioregion) | none | – |
 | columbia-basin | none (informal; not a single WBD unit) | none | – |
-| lower-columbia | Lower Columbia | 1708 | HUC-4 |
-| columbia-sandy | Lower Columbia-Sandy | 17080001 | HUC-8 |
-| columbia-clatskanie | Lower Columbia-Clatskanie | 17080003 | HUC-8 |
-| salmon-columbia | Salmon Creek-Frontal Columbia River | 1708000301 | HUC-10 |
-| willamette-basin | Willamette | 1709 | HUC-4 |
-| upper-willamette | Upper Willamette | 17090003 | HUC-8 |
-| middle-willamette | Middle Willamette | 17090007 | HUC-8 |
-| lower-willamette | Lower Willamette | 17090012 | HUC-8 |
-| johnson-willamette | Johnson Creek-Willamette River | 1709001201 | HUC-10 |
-| slough-willamette | Columbia Slough-Willamette River | 1709001202 | HUC-10 |
-| columbia-slough | Columbia Slough | 170900120201 | HUC-12 |
-| multnomah-channel | Multnomah Channel | 1709001203 | HUC-10 |
-| tualatin | Tualatin | 17090010 | HUC-8 |
-| fanno-tualatin | Fanno Creek-Tualatin River | 1709001005 | HUC-10 |
-| clackamas | Clackamas | 17090011 | HUC-8 |
+| lower-columbia | Lower Columbia | [1708](https://reference.geoconnex.us/collections/hu04/items/1708) | HUC-4 |
+| columbia-sandy | Lower Columbia-Sandy | [17080001](https://reference.geoconnex.us/collections/hu08/items/17080001) | HUC-8 |
+| columbia-clatskanie | Lower Columbia-Clatskanie | [17080003](https://reference.geoconnex.us/collections/hu08/items/17080003) | HUC-8 |
+| salmon-columbia | Salmon Creek-Frontal Columbia River | [1708000301](https://reference.geoconnex.us/collections/hu10/items/1708000301) | HUC-10 |
+| willamette-basin | Willamette | [1709](https://reference.geoconnex.us/collections/hu04/items/1709) | HUC-4 |
+| upper-willamette | Upper Willamette | [17090003](https://reference.geoconnex.us/collections/hu08/items/17090003) | HUC-8 |
+| middle-willamette | Middle Willamette | [17090007](https://reference.geoconnex.us/collections/hu08/items/17090007) | HUC-8 |
+| lower-willamette | Lower Willamette | [17090012](https://reference.geoconnex.us/collections/hu08/items/17090012) | HUC-8 |
+| johnson-willamette | Johnson Creek-Willamette River | [1709001201](https://reference.geoconnex.us/collections/hu10/items/1709001201) | HUC-10 |
+| slough-willamette | Columbia Slough-Willamette River | [1709001202](https://reference.geoconnex.us/collections/hu10/items/1709001202) | HUC-10 |
+| columbia-slough | Columbia Slough | [170900120201](https://reference.geoconnex.us/collections/hu12/items/170900120201) | HUC-12 |
+| multnomah-channel | Multnomah Channel | [1709001203](https://reference.geoconnex.us/collections/hu10/items/1709001203) | HUC-10 |
+| tualatin | Tualatin | [17090010](https://reference.geoconnex.us/collections/hu08/items/17090010) | HUC-8 |
+| fanno-tualatin | Fanno Creek-Tualatin River | [1709001005](https://reference.geoconnex.us/collections/hu10/items/1709001005) | HUC-10 |
+| clackamas | Clackamas | [17090011](https://reference.geoconnex.us/collections/hu08/items/17090011) | HUC-8 |
 
 **The trickiest pair:** slough-willamette (Columbia Slough-Willamette River, 1709001202, HUC-10) includes columbia-slough (Columbia Slough, 170900120201, HUC-12). The names look alike, but columbia-slough is a smaller unit inside slough-willamette, not a separate area next to it.
 
