@@ -37,7 +37,7 @@ Names are 19 characters or fewer (tested on a repeater). The top three levels (s
 | multnomah-channel | Multnomah Channel | [1709001203](https://reference.geoconnex.us/collections/hu10/items/1709001203) | HUC-10 |
 | tualatin-basin | Tualatin | [17090010](https://reference.geoconnex.us/collections/hu08/items/17090010) | HUC-8 |
 | fanno-tualatin | Fanno Creek-Tualatin River | [1709001005](https://reference.geoconnex.us/collections/hu10/items/1709001005) | HUC-10 |
-| clackamas | Clackamas | [17090011](https://reference.geoconnex.us/collections/hu08/items/17090011) | HUC-8 |
+| clackamas-basin | Clackamas | [17090011](https://reference.geoconnex.us/collections/hu08/items/17090011) | HUC-8 |
 
 **The trickiest pair:** slough-willamette (Columbia Slough-Willamette River, 1709001202, HUC-10) includes columbia-slough (Columbia Slough, 170900120201, HUC-12). The names look alike, but columbia-slough is a smaller unit inside slough-willamette, not a separate area next to it.
 
@@ -45,7 +45,7 @@ Only the units listed here are in the tree. Other HUC-8 units inside 1708 and 17
 
 ### Units that overlap the City of Portland
 
-lower-columbia, columbia-clatskanie, salmon-columbia, willamette-basin, lower-willamette, johnson-willamette, slough-willamette, columbia-slough, multnomah-channel, tualatin-basin, fanno-tualatin (plus the three informal levels above them). No unit lies completely inside the city. clackamas stays just outside the city limits (about 370 m).
+lower-columbia, columbia-clatskanie, salmon-columbia, willamette-basin, lower-willamette, johnson-willamette, slough-willamette, columbia-slough, multnomah-channel, tualatin-basin, fanno-tualatin (plus the three informal levels above them). No unit lies completely inside the city. clackamas-basin stays just outside the city limits (about 370 m).
 
 ## Maps
 
@@ -82,12 +82,12 @@ region load
             multnomah-channel
           tualatin-basin
             fanno-tualatin
-          clackamas
+          clackamas-basin
 
 region save
 ```
 
-- The empty line after `clackamas` ends the input.
+- The empty line after `clackamas-basin` ends the input.
 - If your repeater already has other regions (a city name, an airport code and so on), keep them: add those lines to the block above so they stay in the tree. Whether `region load` replaces or merges the existing tree isn't documented, which is why checking with `region` first matters.
 - `* F` allows flooding for the whole tree, since child regions inherit it.
 - columbia-slough is the 8th level counting from `*`. MeshCore allows up to 8 levels, so nothing more can be added below it.
@@ -116,7 +116,7 @@ region load
   multnomah-channel
   tualatin-basin
   fanno-tualatin
-  clackamas
+  clackamas-basin
 
 region save
 ```
